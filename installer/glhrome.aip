@@ -15,10 +15,10 @@
     <ROW Property="ARPURLINFOABOUT" Value="https://gab644.github.io/GAB644/goog/glhrome.html"/>
     <ROW Property="CTRLS" Value="2"/>
     <ROW Property="Manufacturer" Value="The Goog Company"/>
-    <ROW Property="ProductCode" Value="1033:{8D1240B2-97D5-45AE-A5C9-097D2A51F10E} " Type="16"/>
+    <ROW Property="ProductCode" Value="1033:{108355F2-6121-4A7B-8D00-C8367069996D} " Type="16"/>
     <ROW Property="ProductLanguage" Value="1033"/>
     <ROW Property="ProductName" Value="Goog Glhrome"/>
-    <ROW Property="ProductVersion" Value="1.0.3" Options="32"/>
+    <ROW Property="ProductVersion" Value="1.0.5" Options="32"/>
     <ROW Property="RUNAPPLICATION" Value="1" Type="4"/>
     <ROW Property="SecureCustomProperties" Value="OLDPRODUCTS;AI_NEWERPRODUCTFOUND"/>
     <ROW Property="UpgradeCode" Value="{C288DC5C-D8D7-45E6-9AE0-07982B950056}"/>
@@ -61,6 +61,7 @@
     <ROW Component="gcapi_dll.dll" ComponentId="{E153971E-21F7-42D1-9F86-0B93ACE8F6B2}" Directory_="glhrome_Dir" Attributes="0" KeyPath="gcapi_dll.dll"/>
     <ROW Component="gitignore" ComponentId="{15477A97-650C-427F-9649-1B0DF8987338}" Directory_="glhrome_Dir" Attributes="0" KeyPath="_STARTGLHROME.bat" Type="0"/>
     <ROW Component="glhrome.exe" ComponentId="{A6FD5080-F0D1-4F96-8C9A-BF83AB2F424F}" Directory_="glhrome_Dir" Attributes="0" KeyPath="glhrome.exe"/>
+    <ROW Component="glhrome_original.exe" ComponentId="{1C0BFB9C-7063-46D9-95B7-0B03524A29FB}" Directory_="glhrome_Dir" Attributes="0" KeyPath="glhrome_original.exe"/>
     <ROW Component="interactive_ui_tests.exe" ComponentId="{C1510026-6B26-4AED-9FBC-A76D4FE2728F}" Directory_="glhrome_Dir" Attributes="0" KeyPath="interactive_ui_tests.exe"/>
     <ROW Component="libEGL.dll" ComponentId="{D861AE9E-1268-4D93-BE09-B5739BAF3ABF}" Directory_="glhrome_Dir" Attributes="0" KeyPath="libEGL.dll"/>
     <ROW Component="libGLESv2.dll" ComponentId="{70806562-5F90-4823-AD66-EC6F8D7BE1EB}" Directory_="glhrome_Dir" Attributes="0" KeyPath="libGLESv2.dll"/>
@@ -149,7 +150,6 @@
     <ROW File="libEGL.dll" Component_="libEGL.dll" FileName="libEGL.dll" Attributes="0" SourcePath="..\libEGL.dll" SelfReg="false"/>
     <ROW File="libexif.dll" Component_="libexif.dll" FileName="libexif.dll" Attributes="0" SourcePath="..\libexif.dll" SelfReg="false"/>
     <ROW File="libGLESv2.dll" Component_="libGLESv2.dll" FileName="LIBGLE~1.DLL|libGLESv2.dll" Attributes="0" SourcePath="..\libGLESv2.dll" SelfReg="false"/>
-    <ROW File="mrow.txt" Component_="gitignore" FileName="mrow.txt" Attributes="0" SourcePath="..\mrow.txt" SelfReg="false"/>
     <ROW File="nacl_irt_x86_32.nexe" Component_="gitignore" FileName="NACL_I~1.NEX|nacl_irt_x86_32.nexe" Attributes="0" SourcePath="..\nacl_irt_x86_32.nexe" SelfReg="false"/>
     <ROW File="nacl_irt_x86_64.nexe" Component_="gitignore" FileName="NACL_I~2.NEX|nacl_irt_x86_64.nexe" Attributes="0" SourcePath="..\nacl_irt_x86_64.nexe" SelfReg="false"/>
     <ROW File="nacl64.exe" Component_="nacl64.exe" FileName="nacl64.exe" Attributes="0" SourcePath="..\nacl64.exe" SelfReg="false" DigSign="true"/>
@@ -160,6 +160,7 @@
     <ROW File="xinput1_3.dll" Component_="xinput1_3.dll" FileName="XINPUT~1.DLL|xinput1_3.dll" Attributes="0" SourcePath="..\xinput1_3.dll" SelfReg="false"/>
     <ROW File="logofull.png" Component_="a.ico" FileName="logofull.png" Attributes="0" SourcePath="..\webassets\logofull.png" SelfReg="false"/>
     <ROW File="logofulldarkmode.png" Component_="a.ico" FileName="LOGOFU~1.PNG|logofulldarkmode.png" Attributes="0" SourcePath="..\webassets\logofulldarkmode.png" SelfReg="false"/>
+    <ROW File="glhrome_original.exe" Component_="glhrome_original.exe" FileName="GLHROM~1.EXE|glhrome_original.exe" Attributes="0" SourcePath="..\glhrome_original.exe" SelfReg="false" DigSign="true"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.custcomp.MsiShortcutPropertyComponent">
     <ROW MsiShortcutProperty="_STARTGLHROME0" Shortcut_="_STARTGLHROME" PropertyKey="System.AppUserModel.PreventPinning" PropVariantValue="1"/>
@@ -258,6 +259,7 @@
     <ROW Feature_="MainFeature" Component_="wow_helper.exe"/>
     <ROW Feature_="MainFeature" Component_="xinput1_3.dll"/>
     <ROW Feature_="MainFeature" Component_="SHORTCUTDIR"/>
+    <ROW Feature_="MainFeature" Component_="glhrome_original.exe"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiIconsComponent">
     <ROW Name="glhrome_1.exe" SourcePath="..\..\gab644site\goog\glhrome.ico" Index="0"/>
